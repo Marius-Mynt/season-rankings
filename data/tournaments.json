@@ -48393,6 +48393,4431 @@
           "sets": []
         }
       ]
+    },
+    {
+      "tournament": {
+        "id": 944885,
+        "name": "Toucan's Fight Club 29",
+        "slug": "toucan-s-fight-club-29",
+        "startAt": 1787994000,
+        "endAt": 1788019200
+      },
+      "events": [
+        {
+          "id": 1692281,
+          "name": "Singles",
+          "numEntrants": 15,
+          "videogame": {
+            "id": 1386,
+            "name": "Super Smash Bros. Ultimate"
+          },
+          "entrants": [
+            {
+              "id": 24527418,
+              "name": "Red Tiger",
+              "participants": [
+                {
+                  "id": 22459395,
+                  "gamerTag": "Red Tiger",
+                  "prefix": null,
+                  "user": {
+                    "id": 3465244,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24527338,
+              "name": "Otrebor",
+              "participants": [
+                {
+                  "id": 22459330,
+                  "gamerTag": "Otrebor",
+                  "prefix": "",
+                  "user": {
+                    "id": 33703,
+                    "name": "Roberto P."
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24527336,
+              "name": "Fwerix",
+              "participants": [
+                {
+                  "id": 22459328,
+                  "gamerTag": "Fwerix",
+                  "prefix": null,
+                  "user": {
+                    "id": 1764100,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24514475,
+              "name": "FNG | ErenSans99",
+              "participants": [
+                {
+                  "id": 22448159,
+                  "gamerTag": "ErenSans99",
+                  "prefix": "FNG",
+                  "user": {
+                    "id": 2975898,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24502891,
+              "name": "TizioLVL85",
+              "participants": [
+                {
+                  "id": 22438229,
+                  "gamerTag": "TizioLVL85",
+                  "prefix": "",
+                  "user": {
+                    "id": 2814817,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24502856,
+              "name": "Yungnils",
+              "participants": [
+                {
+                  "id": 22438203,
+                  "gamerTag": "Yungnils",
+                  "prefix": "",
+                  "user": {
+                    "id": 3114133,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24502441,
+              "name": "Margi",
+              "participants": [
+                {
+                  "id": 22437840,
+                  "gamerTag": "Margi",
+                  "prefix": "",
+                  "user": {
+                    "id": 767755,
+                    "name": "Valeria Moriello"
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24485317,
+              "name": "DUNK | Ryusei",
+              "participants": [
+                {
+                  "id": 22423361,
+                  "gamerTag": "Ryusei",
+                  "prefix": "DUNK",
+                  "user": {
+                    "id": 217291,
+                    "name": "Raffaele Folchetti"
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24484618,
+              "name": "Ealot Van Zieks",
+              "participants": [
+                {
+                  "id": 22422764,
+                  "gamerTag": "Ealot Van Zieks",
+                  "prefix": null,
+                  "user": {
+                    "id": 1536443,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24452558,
+              "name": "Entony",
+              "participants": [
+                {
+                  "id": 22395584,
+                  "gamerTag": "Entony",
+                  "prefix": "",
+                  "user": {
+                    "id": 3116222,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24449357,
+              "name": "Echo",
+              "participants": [
+                {
+                  "id": 22393072,
+                  "gamerTag": "Echo",
+                  "prefix": "",
+                  "user": {
+                    "id": 5283,
+                    "name": "Daniele T."
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24444037,
+              "name": "Marius",
+              "participants": [
+                {
+                  "id": 22388217,
+                  "gamerTag": "Marius",
+                  "prefix": "",
+                  "user": {
+                    "id": 2907028,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24443151,
+              "name": "FNG | Fratm空",
+              "participants": [
+                {
+                  "id": 22387447,
+                  "gamerTag": "Fratm空",
+                  "prefix": "FNG",
+                  "user": {
+                    "id": 2908847,
+                    "name": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24442850,
+              "name": "Clavis | Raicuta",
+              "participants": [
+                {
+                  "id": 22387168,
+                  "gamerTag": "Raicuta",
+                  "prefix": "Clavis",
+                  "user": {
+                    "id": 997771,
+                    "name": "Eugenio Sommella"
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24442817,
+              "name": "Sbonnie",
+              "participants": [
+                {
+                  "id": 22387155,
+                  "gamerTag": "Sbonnie",
+                  "prefix": null,
+                  "user": {
+                    "id": 2069321,
+                    "name": null
+                  }
+                }
+              ]
+            }
+          ],
+          "standings": [
+            {
+              "placement": 1,
+              "entrant": {
+                "id": 24527338,
+                "name": "Otrebor",
+                "participants": [
+                  {
+                    "gamerTag": "Otrebor",
+                    "prefix": "",
+                    "user": {
+                      "id": 33703,
+                      "name": "Roberto P."
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 2,
+              "entrant": {
+                "id": 24442850,
+                "name": "Clavis | Raicuta",
+                "participants": [
+                  {
+                    "gamerTag": "Raicuta",
+                    "prefix": "Clavis",
+                    "user": {
+                      "id": 997771,
+                      "name": "Eugenio Sommella"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 3,
+              "entrant": {
+                "id": 24443151,
+                "name": "FNG | Fratm空",
+                "participants": [
+                  {
+                    "gamerTag": "Fratm空",
+                    "prefix": "FNG",
+                    "user": {
+                      "id": 2908847,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 4,
+              "entrant": {
+                "id": 24442817,
+                "name": "Sbonnie",
+                "participants": [
+                  {
+                    "gamerTag": "Sbonnie",
+                    "prefix": null,
+                    "user": {
+                      "id": 2069321,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 5,
+              "entrant": {
+                "id": 24502441,
+                "name": "Margi",
+                "participants": [
+                  {
+                    "gamerTag": "Margi",
+                    "prefix": "",
+                    "user": {
+                      "id": 767755,
+                      "name": "Valeria Moriello"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 5,
+              "entrant": {
+                "id": 24485317,
+                "name": "DUNK | Ryusei",
+                "participants": [
+                  {
+                    "gamerTag": "Ryusei",
+                    "prefix": "DUNK",
+                    "user": {
+                      "id": 217291,
+                      "name": "Raffaele Folchetti"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 7,
+              "entrant": {
+                "id": 24444037,
+                "name": "Marius",
+                "participants": [
+                  {
+                    "gamerTag": "Marius",
+                    "prefix": "",
+                    "user": {
+                      "id": 2907028,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 7,
+              "entrant": {
+                "id": 24484618,
+                "name": "Ealot Van Zieks",
+                "participants": [
+                  {
+                    "gamerTag": "Ealot Van Zieks",
+                    "prefix": null,
+                    "user": {
+                      "id": 1536443,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 9,
+              "entrant": {
+                "id": 24452558,
+                "name": "Entony",
+                "participants": [
+                  {
+                    "gamerTag": "Entony",
+                    "prefix": "",
+                    "user": {
+                      "id": 3116222,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 9,
+              "entrant": {
+                "id": 24514475,
+                "name": "FNG | ErenSans99",
+                "participants": [
+                  {
+                    "gamerTag": "ErenSans99",
+                    "prefix": "FNG",
+                    "user": {
+                      "id": 2975898,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 9,
+              "entrant": {
+                "id": 24502856,
+                "name": "Yungnils",
+                "participants": [
+                  {
+                    "gamerTag": "Yungnils",
+                    "prefix": "",
+                    "user": {
+                      "id": 3114133,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 9,
+              "entrant": {
+                "id": 24502891,
+                "name": "TizioLVL85",
+                "participants": [
+                  {
+                    "gamerTag": "TizioLVL85",
+                    "prefix": "",
+                    "user": {
+                      "id": 2814817,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 13,
+              "entrant": {
+                "id": 24527418,
+                "name": "Red Tiger",
+                "participants": [
+                  {
+                    "gamerTag": "Red Tiger",
+                    "prefix": null,
+                    "user": {
+                      "id": 3465244,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 13,
+              "entrant": {
+                "id": 24449357,
+                "name": "Echo",
+                "participants": [
+                  {
+                    "gamerTag": "Echo",
+                    "prefix": "",
+                    "user": {
+                      "id": 5283,
+                      "name": "Daniele T."
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "placement": 13,
+              "entrant": {
+                "id": 24527336,
+                "name": "Fwerix",
+                "participants": [
+                  {
+                    "gamerTag": "Fwerix",
+                    "prefix": null,
+                    "user": {
+                      "id": 1764100,
+                      "name": null
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "sets": [
+            {
+              "id": 107047638,
+              "fullRoundText": "Grand Final",
+              "round": 5,
+              "completedAt": 1788022027,
+              "winnerId": 24527338,
+              "displayScore": "Otrebor 3 - Clavis | Raicuta 2",
+              "games": [
+                {
+                  "id": 40448319,
+                  "orderNum": 1,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40448320,
+                  "orderNum": 2,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40448321,
+                  "orderNum": 3,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40448322,
+                  "orderNum": 4,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40448323,
+                  "orderNum": 5,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047638-0",
+                  "entrant": {
+                    "id": 24527338,
+                    "name": "Otrebor",
+                    "participants": [
+                      {
+                        "gamerTag": "Otrebor",
+                        "prefix": "",
+                        "user": {
+                          "id": 33703
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047638-1",
+                  "entrant": {
+                    "id": 24442850,
+                    "name": "Clavis | Raicuta",
+                    "participants": [
+                      {
+                        "gamerTag": "Raicuta",
+                        "prefix": "Clavis",
+                        "user": {
+                          "id": 997771
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 2
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047637,
+              "fullRoundText": "Winners Final",
+              "round": 4,
+              "completedAt": 1788017598,
+              "winnerId": 24527338,
+              "displayScore": "Otrebor 3 - Clavis | Raicuta 1",
+              "games": [
+                {
+                  "id": 40446968,
+                  "orderNum": 1,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40446969,
+                  "orderNum": 2,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40446970,
+                  "orderNum": 3,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40446971,
+                  "orderNum": 4,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047637-0",
+                  "entrant": {
+                    "id": 24527338,
+                    "name": "Otrebor",
+                    "participants": [
+                      {
+                        "gamerTag": "Otrebor",
+                        "prefix": "",
+                        "user": {
+                          "id": 33703
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047637-1",
+                  "entrant": {
+                    "id": 24442850,
+                    "name": "Clavis | Raicuta",
+                    "participants": [
+                      {
+                        "gamerTag": "Raicuta",
+                        "prefix": "Clavis",
+                        "user": {
+                          "id": 997771
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 1
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047669,
+              "fullRoundText": "Losers Final",
+              "round": -8,
+              "completedAt": 1788020205,
+              "winnerId": 24442850,
+              "displayScore": "Clavis | Raicuta 3 - FNG | Fratm空 0",
+              "games": [
+                {
+                  "id": 40447523,
+                  "orderNum": 1,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    }
+                  ]
+                },
+                {
+                  "id": 40447555,
+                  "orderNum": 2,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    }
+                  ]
+                },
+                {
+                  "id": 40447604,
+                  "orderNum": 3,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047669-0",
+                  "entrant": {
+                    "id": 24442850,
+                    "name": "Clavis | Raicuta",
+                    "participants": [
+                      {
+                        "gamerTag": "Raicuta",
+                        "prefix": "Clavis",
+                        "user": {
+                          "id": 997771
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047669-1",
+                  "entrant": {
+                    "id": 24443151,
+                    "name": "FNG | Fratm空",
+                    "participants": [
+                      {
+                        "gamerTag": "Fratm空",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2908847
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047668,
+              "fullRoundText": "Losers Semi-Final",
+              "round": -7,
+              "completedAt": 1788019486,
+              "winnerId": 24443151,
+              "displayScore": "Sbonnie 2 - FNG | Fratm空 3",
+              "games": [
+                {
+                  "id": 40447499,
+                  "orderNum": 1,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    }
+                  ]
+                },
+                {
+                  "id": 40447500,
+                  "orderNum": 2,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    }
+                  ]
+                },
+                {
+                  "id": 40447501,
+                  "orderNum": 3,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    }
+                  ]
+                },
+                {
+                  "id": 40447502,
+                  "orderNum": 4,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    }
+                  ]
+                },
+                {
+                  "id": 40447503,
+                  "orderNum": 5,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047668-0",
+                  "entrant": {
+                    "id": 24442817,
+                    "name": "Sbonnie",
+                    "participants": [
+                      {
+                        "gamerTag": "Sbonnie",
+                        "prefix": null,
+                        "user": {
+                          "id": 2069321
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 2
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047668-1",
+                  "entrant": {
+                    "id": 24443151,
+                    "name": "FNG | Fratm空",
+                    "participants": [
+                      {
+                        "gamerTag": "Fratm空",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2908847
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047635,
+              "fullRoundText": "Winners Semi-Final",
+              "round": 3,
+              "completedAt": 1788011018,
+              "winnerId": 24527338,
+              "displayScore": "Otrebor 3 - Margi 0",
+              "games": [
+                {
+                  "id": 40444764,
+                  "orderNum": 1,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40444765,
+                  "orderNum": 2,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40444766,
+                  "orderNum": 3,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047635-0",
+                  "entrant": {
+                    "id": 24527338,
+                    "name": "Otrebor",
+                    "participants": [
+                      {
+                        "gamerTag": "Otrebor",
+                        "prefix": "",
+                        "user": {
+                          "id": 33703
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047635-1",
+                  "entrant": {
+                    "id": 24502441,
+                    "name": "Margi",
+                    "participants": [
+                      {
+                        "gamerTag": "Margi",
+                        "prefix": "",
+                        "user": {
+                          "id": 767755
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047636,
+              "fullRoundText": "Winners Semi-Final",
+              "round": 3,
+              "completedAt": 1788012475,
+              "winnerId": 24442850,
+              "displayScore": "Clavis | Raicuta 3 - DUNK | Ryusei 1",
+              "games": [
+                {
+                  "id": 40445138,
+                  "orderNum": 1,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40445139,
+                  "orderNum": 2,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40445140,
+                  "orderNum": 3,
+                  "winnerId": 24485317,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40445141,
+                  "orderNum": 4,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047636-0",
+                  "entrant": {
+                    "id": 24442850,
+                    "name": "Clavis | Raicuta",
+                    "participants": [
+                      {
+                        "gamerTag": "Raicuta",
+                        "prefix": "Clavis",
+                        "user": {
+                          "id": 997771
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047636-1",
+                  "entrant": {
+                    "id": 24485317,
+                    "name": "DUNK | Ryusei",
+                    "participants": [
+                      {
+                        "gamerTag": "Ryusei",
+                        "prefix": "DUNK",
+                        "user": {
+                          "id": 217291
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 1
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047667,
+              "fullRoundText": "Losers Quarter-Final",
+              "round": -6,
+              "completedAt": 1788015841,
+              "winnerId": 24443151,
+              "displayScore": "DUNK | Ryusei 1 - FNG | Fratm空 3",
+              "games": [
+                {
+                  "id": 40446172,
+                  "orderNum": 1,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40446173,
+                  "orderNum": 2,
+                  "winnerId": 24485317,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40446174,
+                  "orderNum": 3,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40446303,
+                  "orderNum": 4,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047667-0",
+                  "entrant": {
+                    "id": 24485317,
+                    "name": "DUNK | Ryusei",
+                    "participants": [
+                      {
+                        "gamerTag": "Ryusei",
+                        "prefix": "DUNK",
+                        "user": {
+                          "id": 217291
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 1
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047667-1",
+                  "entrant": {
+                    "id": 24443151,
+                    "name": "FNG | Fratm空",
+                    "participants": [
+                      {
+                        "gamerTag": "Fratm空",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2908847
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047666,
+              "fullRoundText": "Losers Quarter-Final",
+              "round": -6,
+              "completedAt": 1788014429,
+              "winnerId": 24442817,
+              "displayScore": "Margi 2 - Sbonnie 3",
+              "games": [
+                {
+                  "id": 40445867,
+                  "orderNum": 1,
+                  "winnerId": 24502441,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                },
+                {
+                  "id": 40445868,
+                  "orderNum": 2,
+                  "winnerId": 24502441,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                },
+                {
+                  "id": 40445869,
+                  "orderNum": 3,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                },
+                {
+                  "id": 40445870,
+                  "orderNum": 4,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                },
+                {
+                  "id": 40445871,
+                  "orderNum": 5,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047666-0",
+                  "entrant": {
+                    "id": 24502441,
+                    "name": "Margi",
+                    "participants": [
+                      {
+                        "gamerTag": "Margi",
+                        "prefix": "",
+                        "user": {
+                          "id": 767755
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 2
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047666-1",
+                  "entrant": {
+                    "id": 24442817,
+                    "name": "Sbonnie",
+                    "participants": [
+                      {
+                        "gamerTag": "Sbonnie",
+                        "prefix": null,
+                        "user": {
+                          "id": 2069321
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047664,
+              "fullRoundText": "Losers Round 3",
+              "round": -5,
+              "completedAt": 1788010027,
+              "winnerId": 24442817,
+              "displayScore": "Sbonnie 3 - Ealot Van Zieks 1",
+              "games": [
+                {
+                  "id": 40444398,
+                  "orderNum": 1,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    }
+                  ]
+                },
+                {
+                  "id": 40444399,
+                  "orderNum": 2,
+                  "winnerId": 24484618,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    }
+                  ]
+                },
+                {
+                  "id": 40444462,
+                  "orderNum": 3,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    }
+                  ]
+                },
+                {
+                  "id": 40444482,
+                  "orderNum": 4,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047664-0",
+                  "entrant": {
+                    "id": 24442817,
+                    "name": "Sbonnie",
+                    "participants": [
+                      {
+                        "gamerTag": "Sbonnie",
+                        "prefix": null,
+                        "user": {
+                          "id": 2069321
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047664-1",
+                  "entrant": {
+                    "id": 24484618,
+                    "name": "Ealot Van Zieks",
+                    "participants": [
+                      {
+                        "gamerTag": "Ealot Van Zieks",
+                        "prefix": null,
+                        "user": {
+                          "id": 1536443
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 1
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047665,
+              "fullRoundText": "Losers Round 3",
+              "round": -5,
+              "completedAt": 1788008596,
+              "winnerId": 24443151,
+              "displayScore": "Marius 1 - FNG | Fratm空 3",
+              "games": [
+                {
+                  "id": 40444228,
+                  "orderNum": 1,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    }
+                  ]
+                },
+                {
+                  "id": 40444229,
+                  "orderNum": 2,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    }
+                  ]
+                },
+                {
+                  "id": 40444230,
+                  "orderNum": 3,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1285
+                    }
+                  ]
+                },
+                {
+                  "id": 40444231,
+                  "orderNum": 4,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1285
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047665-0",
+                  "entrant": {
+                    "id": 24444037,
+                    "name": "Marius",
+                    "participants": [
+                      {
+                        "gamerTag": "Marius",
+                        "prefix": "",
+                        "user": {
+                          "id": 2907028
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 1
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047665-1",
+                  "entrant": {
+                    "id": 24443151,
+                    "name": "FNG | Fratm空",
+                    "participants": [
+                      {
+                        "gamerTag": "Fratm空",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2908847
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047631,
+              "fullRoundText": "Winners Quarter-Final",
+              "round": 2,
+              "completedAt": 1788000777,
+              "winnerId": 24527338,
+              "displayScore": "Otrebor 3 - FNG | ErenSans99 0",
+              "games": [
+                {
+                  "id": 40442382,
+                  "orderNum": 1,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40442383,
+                  "orderNum": 2,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                },
+                {
+                  "id": 40442384,
+                  "orderNum": 3,
+                  "winnerId": 24527338,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527338,
+                        "name": "Otrebor"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1766
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047631-0",
+                  "entrant": {
+                    "id": 24527338,
+                    "name": "Otrebor",
+                    "participants": [
+                      {
+                        "gamerTag": "Otrebor",
+                        "prefix": "",
+                        "user": {
+                          "id": 33703
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047631-1",
+                  "entrant": {
+                    "id": 24514475,
+                    "name": "FNG | ErenSans99",
+                    "participants": [
+                      {
+                        "gamerTag": "ErenSans99",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2975898
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047632,
+              "fullRoundText": "Winners Quarter-Final",
+              "round": 2,
+              "completedAt": 1788001073,
+              "winnerId": 24502441,
+              "displayScore": "Marius 2 - Margi 3",
+              "games": [
+                {
+                  "id": 40442469,
+                  "orderNum": 1,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                },
+                {
+                  "id": 40442470,
+                  "orderNum": 2,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                },
+                {
+                  "id": 40442471,
+                  "orderNum": 3,
+                  "winnerId": 24502441,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                },
+                {
+                  "id": 40442472,
+                  "orderNum": 4,
+                  "winnerId": 24502441,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                },
+                {
+                  "id": 40442473,
+                  "orderNum": 5,
+                  "winnerId": 24502441,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047632-0",
+                  "entrant": {
+                    "id": 24444037,
+                    "name": "Marius",
+                    "participants": [
+                      {
+                        "gamerTag": "Marius",
+                        "prefix": "",
+                        "user": {
+                          "id": 2907028
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 2
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047632-1",
+                  "entrant": {
+                    "id": 24502441,
+                    "name": "Margi",
+                    "participants": [
+                      {
+                        "gamerTag": "Margi",
+                        "prefix": "",
+                        "user": {
+                          "id": 767755
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047633,
+              "fullRoundText": "Winners Quarter-Final",
+              "round": 2,
+              "completedAt": 1788000809,
+              "winnerId": 24442850,
+              "displayScore": "Clavis | Raicuta 3 - Ealot Van Zieks 0",
+              "games": [
+                {
+                  "id": 40442397,
+                  "orderNum": 1,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    }
+                  ]
+                },
+                {
+                  "id": 40442398,
+                  "orderNum": 2,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    }
+                  ]
+                },
+                {
+                  "id": 40442399,
+                  "orderNum": 3,
+                  "winnerId": 24442850,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442850,
+                        "name": "Clavis | Raicuta"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1298
+                    },
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047633-0",
+                  "entrant": {
+                    "id": 24442850,
+                    "name": "Clavis | Raicuta",
+                    "participants": [
+                      {
+                        "gamerTag": "Raicuta",
+                        "prefix": "Clavis",
+                        "user": {
+                          "id": 997771
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047633-1",
+                  "entrant": {
+                    "id": 24484618,
+                    "name": "Ealot Van Zieks",
+                    "participants": [
+                      {
+                        "gamerTag": "Ealot Van Zieks",
+                        "prefix": null,
+                        "user": {
+                          "id": 1536443
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047634,
+              "fullRoundText": "Winners Quarter-Final",
+              "round": 2,
+              "completedAt": 1788001739,
+              "winnerId": 24485317,
+              "displayScore": "DUNK | Ryusei 3 - Sbonnie 0",
+              "games": [
+                {
+                  "id": 40442563,
+                  "orderNum": 1,
+                  "winnerId": 24485317,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40442564,
+                  "orderNum": 2,
+                  "winnerId": 24485317,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40442592,
+                  "orderNum": 3,
+                  "winnerId": 24485317,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047634-0",
+                  "entrant": {
+                    "id": 24485317,
+                    "name": "DUNK | Ryusei",
+                    "participants": [
+                      {
+                        "gamerTag": "Ryusei",
+                        "prefix": "DUNK",
+                        "user": {
+                          "id": 217291
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047634-1",
+                  "entrant": {
+                    "id": 24442817,
+                    "name": "Sbonnie",
+                    "participants": [
+                      {
+                        "gamerTag": "Sbonnie",
+                        "prefix": null,
+                        "user": {
+                          "id": 2069321
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047660,
+              "fullRoundText": "Losers Round 2",
+              "round": -4,
+              "completedAt": 1788007323,
+              "winnerId": 24442817,
+              "displayScore": "Sbonnie 3 - Entony 0",
+              "games": [
+                {
+                  "id": 40443978,
+                  "orderNum": 1,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24452558,
+                        "name": "Entony"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    }
+                  ]
+                },
+                {
+                  "id": 40443979,
+                  "orderNum": 2,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24452558,
+                        "name": "Entony"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1301
+                    }
+                  ]
+                },
+                {
+                  "id": 40443980,
+                  "orderNum": 3,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24452558,
+                        "name": "Entony"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1297
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047660-0",
+                  "entrant": {
+                    "id": 24442817,
+                    "name": "Sbonnie",
+                    "participants": [
+                      {
+                        "gamerTag": "Sbonnie",
+                        "prefix": null,
+                        "user": {
+                          "id": 2069321
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047660-1",
+                  "entrant": {
+                    "id": 24452558,
+                    "name": "Entony",
+                    "participants": [
+                      {
+                        "gamerTag": "Entony",
+                        "prefix": "",
+                        "user": {
+                          "id": 3116222
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047661,
+              "fullRoundText": "Losers Round 2",
+              "round": -4,
+              "completedAt": 1788001841,
+              "winnerId": 24484618,
+              "displayScore": "Ealot Van Zieks 3 - Yungnils 0",
+              "games": [
+                {
+                  "id": 40442677,
+                  "orderNum": 1,
+                  "winnerId": 24484618,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1336
+                    }
+                  ]
+                },
+                {
+                  "id": 40442678,
+                  "orderNum": 2,
+                  "winnerId": 24484618,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1336
+                    }
+                  ]
+                },
+                {
+                  "id": 40442679,
+                  "orderNum": 3,
+                  "winnerId": 24484618,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1275
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047661-0",
+                  "entrant": {
+                    "id": 24484618,
+                    "name": "Ealot Van Zieks",
+                    "participants": [
+                      {
+                        "gamerTag": "Ealot Van Zieks",
+                        "prefix": null,
+                        "user": {
+                          "id": 1536443
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047661-1",
+                  "entrant": {
+                    "id": 24502856,
+                    "name": "Yungnils",
+                    "participants": [
+                      {
+                        "gamerTag": "Yungnils",
+                        "prefix": "",
+                        "user": {
+                          "id": 3114133
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047662,
+              "fullRoundText": "Losers Round 2",
+              "round": -4,
+              "completedAt": 1788001807,
+              "winnerId": 24444037,
+              "displayScore": "Marius 3 - TizioLVL85 1",
+              "games": [
+                {
+                  "id": 40442663,
+                  "orderNum": 1,
+                  "winnerId": 24502891,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502891,
+                        "name": "TizioLVL85"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1333
+                    }
+                  ]
+                },
+                {
+                  "id": 40442664,
+                  "orderNum": 2,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502891,
+                        "name": "TizioLVL85"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1333
+                    }
+                  ]
+                },
+                {
+                  "id": 40442665,
+                  "orderNum": 3,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502891,
+                        "name": "TizioLVL85"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1333
+                    }
+                  ]
+                },
+                {
+                  "id": 40442666,
+                  "orderNum": 4,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502891,
+                        "name": "TizioLVL85"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1333
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047662-0",
+                  "entrant": {
+                    "id": 24444037,
+                    "name": "Marius",
+                    "participants": [
+                      {
+                        "gamerTag": "Marius",
+                        "prefix": "",
+                        "user": {
+                          "id": 2907028
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047662-1",
+                  "entrant": {
+                    "id": 24502891,
+                    "name": "TizioLVL85",
+                    "participants": [
+                      {
+                        "gamerTag": "TizioLVL85",
+                        "prefix": "",
+                        "user": {
+                          "id": 2814817
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 1
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047663,
+              "fullRoundText": "Losers Round 2",
+              "round": -4,
+              "completedAt": 1788002328,
+              "winnerId": 24443151,
+              "displayScore": "FNG | ErenSans99 0 - FNG | Fratm空 3",
+              "games": [
+                {
+                  "id": 40442807,
+                  "orderNum": 1,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    }
+                  ]
+                },
+                {
+                  "id": 40442808,
+                  "orderNum": 2,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    }
+                  ]
+                },
+                {
+                  "id": 40442809,
+                  "orderNum": 3,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047663-0",
+                  "entrant": {
+                    "id": 24514475,
+                    "name": "FNG | ErenSans99",
+                    "participants": [
+                      {
+                        "gamerTag": "ErenSans99",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2975898
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047663-1",
+                  "entrant": {
+                    "id": 24443151,
+                    "name": "FNG | Fratm空",
+                    "participants": [
+                      {
+                        "gamerTag": "Fratm空",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2908847
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047657,
+              "fullRoundText": "Losers Round 1",
+              "round": -3,
+              "completedAt": 1788000556,
+              "winnerId": 24502856,
+              "displayScore": "Red Tiger 0 - Yungnils 3",
+              "games": [
+                {
+                  "id": 40442334,
+                  "orderNum": 1,
+                  "winnerId": 24502856,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1336
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527418,
+                        "name": "Red Tiger"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1340
+                    }
+                  ]
+                },
+                {
+                  "id": 40442335,
+                  "orderNum": 2,
+                  "winnerId": 24502856,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1336
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527418,
+                        "name": "Red Tiger"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1340
+                    }
+                  ]
+                },
+                {
+                  "id": 40442336,
+                  "orderNum": 3,
+                  "winnerId": 24502856,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1336
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527418,
+                        "name": "Red Tiger"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1340
+                    }
+                  ]
+                },
+                {
+                  "id": 40442337,
+                  "orderNum": 4,
+                  "winnerId": null,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1336
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527418,
+                        "name": "Red Tiger"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1340
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047657-0",
+                  "entrant": {
+                    "id": 24527418,
+                    "name": "Red Tiger",
+                    "participants": [
+                      {
+                        "gamerTag": "Red Tiger",
+                        "prefix": null,
+                        "user": {
+                          "id": 3465244
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047657-1",
+                  "entrant": {
+                    "id": 24502856,
+                    "name": "Yungnils",
+                    "participants": [
+                      {
+                        "gamerTag": "Yungnils",
+                        "prefix": "",
+                        "user": {
+                          "id": 3114133
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047658,
+              "fullRoundText": "Losers Round 1",
+              "round": -3,
+              "completedAt": 1787999099,
+              "winnerId": 24502891,
+              "displayScore": "DQ",
+              "games": null,
+              "slots": [
+                {
+                  "id": "107047658-0",
+                  "entrant": {
+                    "id": 24449357,
+                    "name": "Echo",
+                    "participants": [
+                      {
+                        "gamerTag": "Echo",
+                        "prefix": "",
+                        "user": {
+                          "id": 5283
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": -1
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047658-1",
+                  "entrant": {
+                    "id": 24502891,
+                    "name": "TizioLVL85",
+                    "participants": [
+                      {
+                        "gamerTag": "TizioLVL85",
+                        "prefix": "",
+                        "user": {
+                          "id": 2814817
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": null
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047659,
+              "fullRoundText": "Losers Round 1",
+              "round": -3,
+              "completedAt": 1788000733,
+              "winnerId": 24443151,
+              "displayScore": "FNG | Fratm空 3 - Fwerix 0",
+              "games": [
+                {
+                  "id": 40442368,
+                  "orderNum": 1,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527336,
+                        "name": "Fwerix"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1302
+                    }
+                  ]
+                },
+                {
+                  "id": 40442369,
+                  "orderNum": 2,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527336,
+                        "name": "Fwerix"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1302
+                    }
+                  ]
+                },
+                {
+                  "id": 40442370,
+                  "orderNum": 3,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527336,
+                        "name": "Fwerix"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1302
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047659-0",
+                  "entrant": {
+                    "id": 24443151,
+                    "name": "FNG | Fratm空",
+                    "participants": [
+                      {
+                        "gamerTag": "Fratm空",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2908847
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047659-1",
+                  "entrant": {
+                    "id": 24527336,
+                    "name": "Fwerix",
+                    "participants": [
+                      {
+                        "gamerTag": "Fwerix",
+                        "prefix": null,
+                        "user": {
+                          "id": 1764100
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047624,
+              "fullRoundText": "Winners Round 1",
+              "round": 1,
+              "completedAt": 1787999318,
+              "winnerId": 24514475,
+              "displayScore": "Entony 0 - FNG | ErenSans99 3",
+              "games": [
+                {
+                  "id": 40442058,
+                  "orderNum": 1,
+                  "winnerId": 24514475,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24452558,
+                        "name": "Entony"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    }
+                  ]
+                },
+                {
+                  "id": 40442059,
+                  "orderNum": 2,
+                  "winnerId": 24514475,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24452558,
+                        "name": "Entony"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    }
+                  ]
+                },
+                {
+                  "id": 40442060,
+                  "orderNum": 3,
+                  "winnerId": 24514475,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24452558,
+                        "name": "Entony"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1407
+                    },
+                    {
+                      "entrant": {
+                        "id": 24514475,
+                        "name": "FNG | ErenSans99"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1294
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047624-0",
+                  "entrant": {
+                    "id": 24452558,
+                    "name": "Entony",
+                    "participants": [
+                      {
+                        "gamerTag": "Entony",
+                        "prefix": "",
+                        "user": {
+                          "id": 3116222
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047624-1",
+                  "entrant": {
+                    "id": 24514475,
+                    "name": "FNG | ErenSans99",
+                    "participants": [
+                      {
+                        "gamerTag": "ErenSans99",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2975898
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047625,
+              "fullRoundText": "Winners Round 1",
+              "round": 1,
+              "completedAt": 1787998905,
+              "winnerId": 24444037,
+              "displayScore": "Marius 3 - Red Tiger 0",
+              "games": [
+                {
+                  "id": 40441998,
+                  "orderNum": 1,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527418,
+                        "name": "Red Tiger"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1340
+                    }
+                  ]
+                },
+                {
+                  "id": 40441999,
+                  "orderNum": 2,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527418,
+                        "name": "Red Tiger"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1340
+                    }
+                  ]
+                },
+                {
+                  "id": 40442000,
+                  "orderNum": 3,
+                  "winnerId": 24444037,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24444037,
+                        "name": "Marius"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1274
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527418,
+                        "name": "Red Tiger"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1340
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047625-0",
+                  "entrant": {
+                    "id": 24444037,
+                    "name": "Marius",
+                    "participants": [
+                      {
+                        "gamerTag": "Marius",
+                        "prefix": "",
+                        "user": {
+                          "id": 2907028
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047625-1",
+                  "entrant": {
+                    "id": 24527418,
+                    "name": "Red Tiger",
+                    "participants": [
+                      {
+                        "gamerTag": "Red Tiger",
+                        "prefix": null,
+                        "user": {
+                          "id": 3465244
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047626,
+              "fullRoundText": "Winners Round 1",
+              "round": 1,
+              "completedAt": 1787999356,
+              "winnerId": 24502441,
+              "displayScore": "Margi 3 - Yungnils 0",
+              "games": [
+                {
+                  "id": 40442070,
+                  "orderNum": 1,
+                  "winnerId": 24502441,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1336
+                    }
+                  ]
+                },
+                {
+                  "id": 40442071,
+                  "orderNum": 2,
+                  "winnerId": 24502441,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1336
+                    }
+                  ]
+                },
+                {
+                  "id": 40442072,
+                  "orderNum": 3,
+                  "winnerId": 24502441,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24502441,
+                        "name": "Margi"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1795
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502856,
+                        "name": "Yungnils"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1275
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047626-0",
+                  "entrant": {
+                    "id": 24502441,
+                    "name": "Margi",
+                    "participants": [
+                      {
+                        "gamerTag": "Margi",
+                        "prefix": "",
+                        "user": {
+                          "id": 767755
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047626-1",
+                  "entrant": {
+                    "id": 24502856,
+                    "name": "Yungnils",
+                    "participants": [
+                      {
+                        "gamerTag": "Yungnils",
+                        "prefix": "",
+                        "user": {
+                          "id": 3114133
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047627,
+              "fullRoundText": "Winners Round 1",
+              "round": 1,
+              "completedAt": 1787996159,
+              "winnerId": 24442850,
+              "displayScore": "DQ",
+              "games": null,
+              "slots": [
+                {
+                  "id": "107047627-0",
+                  "entrant": {
+                    "id": 24442850,
+                    "name": "Clavis | Raicuta",
+                    "participants": [
+                      {
+                        "gamerTag": "Raicuta",
+                        "prefix": "Clavis",
+                        "user": {
+                          "id": 997771
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047627-1",
+                  "entrant": {
+                    "id": 24449357,
+                    "name": "Echo",
+                    "participants": [
+                      {
+                        "gamerTag": "Echo",
+                        "prefix": "",
+                        "user": {
+                          "id": 5283
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": -1
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047628,
+              "fullRoundText": "Winners Round 1",
+              "round": 1,
+              "completedAt": 1787999091,
+              "winnerId": 24484618,
+              "displayScore": "Ealot Van Zieks 3 - TizioLVL85 0",
+              "games": [
+                {
+                  "id": 40442029,
+                  "orderNum": 1,
+                  "winnerId": 24484618,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502891,
+                        "name": "TizioLVL85"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1333
+                    }
+                  ]
+                },
+                {
+                  "id": 40442030,
+                  "orderNum": 2,
+                  "winnerId": 24484618,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502891,
+                        "name": "TizioLVL85"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1333
+                    }
+                  ]
+                },
+                {
+                  "id": 40442031,
+                  "orderNum": 3,
+                  "winnerId": 24484618,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24484618,
+                        "name": "Ealot Van Zieks"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1453
+                    },
+                    {
+                      "entrant": {
+                        "id": 24502891,
+                        "name": "TizioLVL85"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1333
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047628-0",
+                  "entrant": {
+                    "id": 24484618,
+                    "name": "Ealot Van Zieks",
+                    "participants": [
+                      {
+                        "gamerTag": "Ealot Van Zieks",
+                        "prefix": null,
+                        "user": {
+                          "id": 1536443
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047628-1",
+                  "entrant": {
+                    "id": 24502891,
+                    "name": "TizioLVL85",
+                    "participants": [
+                      {
+                        "gamerTag": "TizioLVL85",
+                        "prefix": "",
+                        "user": {
+                          "id": 2814817
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047629,
+              "fullRoundText": "Winners Round 1",
+              "round": 1,
+              "completedAt": 1787999653,
+              "winnerId": 24485317,
+              "displayScore": "DUNK | Ryusei 3 - FNG | Fratm空 2",
+              "games": [
+                {
+                  "id": 40442124,
+                  "orderNum": 1,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40442125,
+                  "orderNum": 2,
+                  "winnerId": 24443151,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40442126,
+                  "orderNum": 3,
+                  "winnerId": 24485317,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40442127,
+                  "orderNum": 4,
+                  "winnerId": 24485317,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                },
+                {
+                  "id": 40442128,
+                  "orderNum": 5,
+                  "winnerId": 24485317,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24443151,
+                        "name": "FNG | Fratm空"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1897
+                    },
+                    {
+                      "entrant": {
+                        "id": 24485317,
+                        "name": "DUNK | Ryusei"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1406
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047629-0",
+                  "entrant": {
+                    "id": 24485317,
+                    "name": "DUNK | Ryusei",
+                    "participants": [
+                      {
+                        "gamerTag": "Ryusei",
+                        "prefix": "DUNK",
+                        "user": {
+                          "id": 217291
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047629-1",
+                  "entrant": {
+                    "id": 24443151,
+                    "name": "FNG | Fratm空",
+                    "participants": [
+                      {
+                        "gamerTag": "Fratm空",
+                        "prefix": "FNG",
+                        "user": {
+                          "id": 2908847
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 2
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            },
+            {
+              "id": 107047630,
+              "fullRoundText": "Winners Round 1",
+              "round": 1,
+              "completedAt": 1787999050,
+              "winnerId": 24442817,
+              "displayScore": "Sbonnie 3 - Fwerix 0",
+              "games": [
+                {
+                  "id": 40442021,
+                  "orderNum": 1,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527336,
+                        "name": "Fwerix"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1302
+                    }
+                  ]
+                },
+                {
+                  "id": 40442022,
+                  "orderNum": 2,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527336,
+                        "name": "Fwerix"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1302
+                    }
+                  ]
+                },
+                {
+                  "id": 40442023,
+                  "orderNum": 3,
+                  "winnerId": 24442817,
+                  "selections": [
+                    {
+                      "entrant": {
+                        "id": 24442817,
+                        "name": "Sbonnie"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1289
+                    },
+                    {
+                      "entrant": {
+                        "id": 24527336,
+                        "name": "Fwerix"
+                      },
+                      "selectionType": "CHARACTER",
+                      "selectionValue": 1302
+                    }
+                  ]
+                }
+              ],
+              "slots": [
+                {
+                  "id": "107047630-0",
+                  "entrant": {
+                    "id": 24442817,
+                    "name": "Sbonnie",
+                    "participants": [
+                      {
+                        "gamerTag": "Sbonnie",
+                        "prefix": null,
+                        "user": {
+                          "id": 2069321
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 1,
+                    "stats": {
+                      "score": {
+                        "value": 3
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "107047630-1",
+                  "entrant": {
+                    "id": 24527336,
+                    "name": "Fwerix",
+                    "participants": [
+                      {
+                        "gamerTag": "Fwerix",
+                        "prefix": null,
+                        "user": {
+                          "id": 1764100
+                        }
+                      }
+                    ]
+                  },
+                  "standing": {
+                    "placement": 2,
+                    "stats": {
+                      "score": {
+                        "value": 0
+                      }
+                    }
+                  }
+                }
+              ],
+              "phaseName": "Bracket",
+              "phaseGroupName": "1"
+            }
+          ]
+        }
+      ]
     }
   ],
   "settings": {
@@ -48511,6 +52936,12 @@
   ],
   "active_season": null,
   "activity_log": [
+    {
+      "timestamp": "2026-09-16T18:41:23.345208",
+      "to_name": "Marius",
+      "action": "Added tournament",
+      "details": "Toucan's Fight Club 29"
+    },
     {
       "timestamp": "2026-08-10T20:17:49.804571",
       "to_name": "Marius",
